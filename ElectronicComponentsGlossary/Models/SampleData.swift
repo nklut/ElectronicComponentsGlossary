@@ -1,3 +1,5 @@
+import SwiftUI
+
 
 let FrequencyProduct1 = FrequencyProduct(
     partnumber: "sample1",
@@ -6,7 +8,7 @@ let FrequencyProduct1 = FrequencyProduct(
     temperatureRange: .consumer,
     package: .SMD1610,
     stability: 20,
-    image: <#T##Image#>
+    image: Image("frequencyImg")
 )
 
 let FrequencyProduct2 = FrequencyProduct(
@@ -16,7 +18,7 @@ let FrequencyProduct2 = FrequencyProduct(
     temperatureRange: .industrial,
     package: .DIP16,
     stability: 25,
-    image: <#T##Image#>
+    image: Image("frequencyImg")
 )
 
 let FrequencyProduct3 = FrequencyProduct(
@@ -26,7 +28,7 @@ let FrequencyProduct3 = FrequencyProduct(
     temperatureRange: .military,
     package: .SMD2012,
     stability: 30,
-    image: <#T##Image#>
+    image: Image("frequencyImg")
 )
 
 let FrequencyProduct4 = FrequencyProduct(
@@ -36,8 +38,7 @@ let FrequencyProduct4 = FrequencyProduct(
     temperatureRange: .consumer,
     package: .SMD1610,
     stability: 2,
-    image: <#T##Image#>
+    image: Image("frequencyImg")
 )
-
 
 let FrequencyProductSamples = [FrequencyProduct1, FrequencyProduct2, FrequencyProduct3, FrequencyProduct4]

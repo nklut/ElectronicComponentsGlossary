@@ -13,6 +13,11 @@
 		1156A62D2EC70A1A00F1976F /* ElectronicComponentsGlossaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1156A6272EC70A1A00F1976F /* ElectronicComponentsGlossaryApp.swift */; };
 		1156A62E2EC70A1A00F1976F /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1156A6282EC70A1A00F1976F /* Item.swift */; };
 		1156A62F2EC70A1A00F1976F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1156A6252EC70A1A00F1976F /* Assets.xcassets */; };
+		1156A63C2EC7163300F1976F /* InfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1156A6382EC7163300F1976F /* InfoView.swift */; };
+		1156A63D2EC7163300F1976F /* InfoDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1156A6392EC7163300F1976F /* InfoDetails.swift */; };
+		1156A63E2EC7163300F1976F /* InfoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1156A63A2EC7163300F1976F /* InfoRow.swift */; };
+		1156A6432EC71E1A00F1976F /* HelloView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1156A6422EC71E1A00F1976F /* HelloView.swift */; };
+		1156A6462EC71F3D00F1976F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1156A6452EC71F3D00F1976F /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -39,6 +44,11 @@
 		1156A6262EC70A1A00F1976F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		1156A6272EC70A1A00F1976F /* ElectronicComponentsGlossaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElectronicComponentsGlossaryApp.swift; sourceTree = "<group>"; };
 		1156A6282EC70A1A00F1976F /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		1156A6382EC7163300F1976F /* InfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoView.swift; sourceTree = "<group>"; };
+		1156A6392EC7163300F1976F /* InfoDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoDetails.swift; sourceTree = "<group>"; };
+		1156A63A2EC7163300F1976F /* InfoRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoRow.swift; sourceTree = "<group>"; };
+		1156A6422EC71E1A00F1976F /* HelloView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelloView.swift; sourceTree = "<group>"; };
+		1156A6452EC71F3D00F1976F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		11D467EF2EC7042B007C41A9 /* ElectronicComponentsGlossary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ElectronicComponentsGlossary.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		11D467FE2EC7042D007C41A9 /* ElectronicComponentsGlossaryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ElectronicComponentsGlossaryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		11D468082EC7042D007C41A9 /* ElectronicComponentsGlossaryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ElectronicComponentsGlossaryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -94,13 +104,50 @@
 		1156A6292EC70A1A00F1976F /* ElectronicComponentsGlossary */ = {
 			isa = PBXGroup;
 			children = (
+				1156A6442EC71F0100F1976F /* SettingsView */,
+				1156A6412EC71E0D00F1976F /* HelloView */,
+				1156A63B2EC7163300F1976F /* InfoView */,
+				1156A6322EC70C4E00F1976F /* Unused */,
 				1156A6242EC70A1A00F1976F /* Models */,
-				1156A6262EC70A1A00F1976F /* ContentView.swift */,
 				1156A6272EC70A1A00F1976F /* ElectronicComponentsGlossaryApp.swift */,
-				1156A6282EC70A1A00F1976F /* Item.swift */,
+				1156A6262EC70A1A00F1976F /* ContentView.swift */,
 				1156A6252EC70A1A00F1976F /* Assets.xcassets */,
 			);
 			path = ElectronicComponentsGlossary;
+			sourceTree = "<group>";
+		};
+		1156A6322EC70C4E00F1976F /* Unused */ = {
+			isa = PBXGroup;
+			children = (
+				1156A6282EC70A1A00F1976F /* Item.swift */,
+			);
+			path = Unused;
+			sourceTree = "<group>";
+		};
+		1156A63B2EC7163300F1976F /* InfoView */ = {
+			isa = PBXGroup;
+			children = (
+				1156A6382EC7163300F1976F /* InfoView.swift */,
+				1156A6392EC7163300F1976F /* InfoDetails.swift */,
+				1156A63A2EC7163300F1976F /* InfoRow.swift */,
+			);
+			path = InfoView;
+			sourceTree = "<group>";
+		};
+		1156A6412EC71E0D00F1976F /* HelloView */ = {
+			isa = PBXGroup;
+			children = (
+				1156A6422EC71E1A00F1976F /* HelloView.swift */,
+			);
+			path = HelloView;
+			sourceTree = "<group>";
+		};
+		1156A6442EC71F0100F1976F /* SettingsView */ = {
+			isa = PBXGroup;
+			children = (
+				1156A6452EC71F3D00F1976F /* SettingsView.swift */,
+			);
+			path = SettingsView;
 			sourceTree = "<group>";
 		};
 		11D467E62EC7042B007C41A9 = {
@@ -265,7 +312,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1156A6432EC71E1A00F1976F /* HelloView.swift in Sources */,
+				1156A63C2EC7163300F1976F /* InfoView.swift in Sources */,
+				1156A63D2EC7163300F1976F /* InfoDetails.swift in Sources */,
+				1156A63E2EC7163300F1976F /* InfoRow.swift in Sources */,
 				1156A62A2EC70A1A00F1976F /* FrequencyProduct.swift in Sources */,
+				1156A6462EC71F3D00F1976F /* SettingsView.swift in Sources */,
 				1156A62B2EC70A1A00F1976F /* SampleData.swift in Sources */,
 				1156A62C2EC70A1A00F1976F /* ContentView.swift in Sources */,
 				1156A62D2EC70A1A00F1976F /* ElectronicComponentsGlossaryApp.swift in Sources */,
