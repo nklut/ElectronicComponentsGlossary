@@ -8,8 +8,10 @@ struct SettingsView: View {
     @State private var soundsEnabled = false
     @State private var brightness: Double = 50.0
     @State private var unitsType = "Metric"
+    @State private var isChanging: Bool = false
     
     @Binding var titleOn: Bool
+    @Binding var infoRowHeight: Double
     
     let units = ["Metric", "Imperial"]
     
@@ -40,9 +42,21 @@ struct SettingsView: View {
             }
             
             Section {
-                VStack{
-                    Text("Brightness: \(Int(brightness))")
-                    Slider(value: $brightness, in: 0...100)
+                VStack {
+                    Text("Row height: \(Int(infoRowHeight))")
+                    Slider(
+                        value: $infoRowHeight,
+                        in: 50...80,
+                        onEditingChanged: { editing in
+                            isChanging = editing
+                        }
+                    )
+                }
+            }
+            
+            Section {
+                if isChanging{
+                    InfoRow(product: FrequencyProduct1, infoRowHeight: infoRowHeight)
                 }
             }
         }
@@ -50,5 +64,5 @@ struct SettingsView: View {
 }
 
 #Preview {
-    SettingsView(titleOn: .constant(true))
+    SettingsView(titleOn: .constant(true), infoRowHeight: .constant(60))
 }

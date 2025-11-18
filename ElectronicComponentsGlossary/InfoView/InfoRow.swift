@@ -3,6 +3,7 @@ import SwiftUI
 
 struct InfoRow: View {
     let product: FrequencyProduct
+    var infoRowHeight: Double
     
     var body: some View {
         HStack {
@@ -21,9 +22,10 @@ struct InfoRow: View {
             }
             Spacer()
         }
+        .frame(height: infoRowHeight)
     }
 }
 
 #Preview {
-    InfoRow(product: FrequencyProductSamples.first!)
+    InfoRow(product: FrequencyProductSamples.first!, infoRowHeight: 50)
 }
