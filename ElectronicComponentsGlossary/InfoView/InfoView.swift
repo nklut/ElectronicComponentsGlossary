@@ -4,6 +4,7 @@ import SwiftUI
 struct InfoView: View {
     
     let products = FrequencyProductSamples
+    var titleOn: Bool
     
     var body: some View {
         NavigationView {
@@ -12,12 +13,12 @@ struct InfoView: View {
                     InfoRow(product: product)
                 }
             }
-            .navigationTitle("Frequency")
+            .navigationTitle(titleOn ? "Frequency" : "")
         }
     }
 }
 
 #Preview {
-    InfoView()
+    InfoView(titleOn: true)
 }
 
