@@ -12,7 +12,7 @@ struct ContentView: View {
                 .tabItem {
                     Label("Info", systemImage: "info.circle")
                 }
-            HelloView()
+            McuMapView()
                 .tabItem {
                     Label("Hello", systemImage: "bookmark.slash")
                 }
