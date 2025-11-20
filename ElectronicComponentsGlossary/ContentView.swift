@@ -1,61 +1,31 @@
-//
-//  ContentView.swift
-//  ElectronicComponentsGlossary
-//
-//  Created by Nikita on 14.11.2025.
-//
-
 import SwiftUI
-import SwiftData
 
 struct ContentView: View {
-    @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
-
+    
+    //@State private var titleOn = true
+    @AppStorage("titleOn") private var titleOn: Bool = true
+    @AppStorage("infoRowHeight") private var infoRowHeight: Double = 60.0
+    
+    @State private var componentName: String = "MCU"
+    
     var body: some View {
-        NavigationSplitView {
-            List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
-                    } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
-                    }
+        TabView {
+            InfoView(titleOn: titleOn, infoRowHeight: infoRowHeight)
+                .tabItem {
+                    Label("Info", systemImage: "info.circle")
                 }
-                .onDelete(perform: deleteItems)
-            }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
+            ICMapView()
+                .tabItem {
+                    Label("IC Map", systemImage: "cpu")
                 }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
-                    }
+            SettingsView(titleOn: $titleOn, infoRowHeight: $infoRowHeight)
+                .tabItem {
+                    Label("Settings", systemImage: "gear")
                 }
-            }
-        } detail: {
-            Text("Select an item")
-        }
-    }
-
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
-        }
-    }
-
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
-            }
         }
     }
 }
 
 #Preview {
     ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
 }
